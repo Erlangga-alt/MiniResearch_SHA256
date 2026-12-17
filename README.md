@@ -21,9 +21,14 @@ This repository contains supporting materials for a mini research project on SHA
 - Test 1: Compare the SHA-256 hash of an original file and its copy.
 - Test 2: Compare the hash after a controlled file modification.
 
-5. Repository Contents
+5. 5. Repository Contents
 
-Supporting scripts, test files, and experiment results will be added here.
+- README.md: Research overview and objectives.
+- perintah_pengujian.txt: PowerShell commands used during testing.
+- hasil_pengujian.md: SHA-256 testing results.
+- 01_original_hash.png: Original file hash evidence.
+- 02_copy_hash_before_modification.png: Copy file hash evidence before modification.
+- 03_copy_hash_after_modification.png: Copy file hash evidence after modification.
 
 6. Disclaimer
 
