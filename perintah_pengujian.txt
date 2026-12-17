@@ -1,0 +1,28 @@
+
+MINI RESEARCH FORESTY
+SHA-256 FILE INTEGRITY VERIFICATION
+
+UJI 1 - VERIFIKASI FILE COPY
+
+1. Menghitung hash file asli:
+Get-FileHash -Path ".\Original\bukti_asli.txt" -Algorithm SHA256
+
+2. Menghitung hash file salinan:
+Get-FileHash -Path ".\Copy\bukti_asli.txt" -Algorithm SHA256
+
+3. Membandingkan kedua hash:
+Kedua hash seharusnya sama jika file tidak berubah.
+
+
+UJI 2 - VERIFIKASI SETELAH MODIFIKASI
+
+1. File salinan diubah isinya.
+
+2. Menghitung ulang hash file asli:
+Get-FileHash -Path ".\Original\bukti_asli.txt" -Algorithm SHA256
+
+3. Menghitung ulang hash file salinan:
+Get-FileHash -Path ".\Copy\bukti_asli.txt" -Algorithm SHA256
+
+4. Membandingkan kedua hash:
+Kedua hash seharusnya berbeda setelah isi file salinan berubah.
