@@ -28,3 +28,11 @@ Supporting scripts, test files, and experiment results will be added here.
 6. Disclaimer
 
 All experiments use dummy files in a controlled environment. No real personal or sensitive data is used.
+
+
+## 7. Proof of Concept (PoC)
+
+The PoC video demonstrates the SHA-256 file integrity verification process, including file copying and modification tests.
+
+Video Demonstration: (https://drive.google.com/drive/folders/1CqCrEhntxIUhTkb8fJvZNn3wryJ1fdL8)
+
